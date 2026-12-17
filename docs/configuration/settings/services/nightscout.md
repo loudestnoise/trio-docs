@@ -1,4 +1,4 @@
-# Visualization and Monitoring ✏️
+# Nightscout
 
 !!! tip "Highlights"
     - *Nightscout* is optional but encouraged
